@@ -1,6 +1,6 @@
 # SilverElixir
 
-Agentic engineering: coding agents write the code, I set the task, approve the plan and check the result. Most of my work is Telegram bots.
+Agentic engineering: coding agents do most of the typing, I decide what gets built and check that it works. I mostly build Telegram bots.
 
 ## Projects
 
