@@ -1,5 +1,7 @@
 # SilverElixir
 
+Agentic engineer.
+
 ## Projects
 
 - [Lumen](https://github.com/S1lverElixir/Lumen) — an AI assistant in Telegram. Answers questions, searches the web, reads links and files, understands photos, videos and voice notes, draws images, voices text and downloads TikTok videos, usually without a watermark. Runs on [Hugging Face Spaces](https://huggingface.co/spaces/SilverElixir/Lumen).
